@@ -66,7 +66,7 @@ Respect the reserved time slots.
 
 * 21:30 - available, edit with repo URI and student numbers
 * 21:45 - available, edit with repo URI and student numbers
-* 22:00 - available, edit with repo URI and student numbers
+* 22:00 - Grupo 04 - 44811 & 5XXXX 
 * 22:15 - available, edit with repo URI and student numbers
 * 22:30 - available, edit with repo URI and student numbers
 * 22:45 - available, edit with repo URI and student numbers
