@@ -46,7 +46,7 @@ Respect the reserved time slots.
 * 09:45 - available, edit with repo URL and student numbers
 * 10:00 - available, edit with repo URL and student numbers
 * 10:15 - available, edit with repo URL and student numbers
-* 10:30 - available, edit with repo URL and student numbers
+* 10:30 - Grupo 14 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-14 | Students: 49452, 47272
 
 ## Calendar - LEIC51N
 
