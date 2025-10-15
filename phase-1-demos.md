@@ -61,7 +61,7 @@ Respect the reserved time slots.
 
 * 20:15 - Grupo 02 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-02 | Students: 48420, 51191, 52123
 * 20:30 - Grupo 06 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-06 | Students: 36240, 42146, 46084
-* 20:45 - available, edit with repo URI and student numbers
+* 20:45 - Grupo 05 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-05 | Students: 49226, 48070, 50929
 * 21:00 - Grupo 07 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-07 | Students: 51700, 47279
 
 * 21:30 - Grupo 04 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-04 | Students: 44811, 50482
