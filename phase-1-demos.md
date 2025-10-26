@@ -28,7 +28,7 @@ Respect the reserved time slots.
 
 ### Thursday, 2025-10-30 (Office F0.20)
 
-* 17:00-17:30 - available, edit with repo URL and student numbers.
+* 17:00-17:30 - Grupo 01 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-01 | Students: 46362, 49448 ,48951
 * 17:30-18:00 - available, edit with repo URL and student numbers.
 * 18:00-18:30 -  |Repository : https://github.com/isel-leic-daw/2025-daw-leic53d-leic-53d-09 |Students :49420.
 * 18:30-19:00 - available, edit with repo URL and student numbers.
