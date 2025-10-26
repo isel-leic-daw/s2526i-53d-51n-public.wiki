@@ -30,7 +30,7 @@ Respect the reserved time slots.
 
 * 17:00-17:30 - available, edit with repo URL and student numbers.
 * 17:30-18:00 - available, edit with repo URL and student numbers.
-* 18:00-18:30 - available, edit with repo URL and student numbers.
+* 18:00-18:30 -  |Repository : https://github.com/isel-leic-daw/2025-daw-leic53d-leic-53d-09 |Students :49420.
 * 18:30-19:00 - available, edit with repo URL and student numbers.
 
 ## Calendar - LEIC53D
