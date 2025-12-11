@@ -2,25 +2,19 @@
 
 ## 2025-12-18 - quinta-feira
 
-14:00-15:00 - disponível para grupos com UM aluno, editar com URI do repositório.
-15:00-16:00 - disponível para grupos com UM aluno, editar com URI do repositório.
-16:00-17:00 - disponível para grupos com UM aluno, editar com URI do repositório.
-17:00-18:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+14:00 - 15:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+15:00 - 16:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+16:00 - 17:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+17:00 - 18:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+18:00 - 19:00 - disponível para grupos com UM aluno, editar com URI do repositório.
 
 ## 2025-12-22 - segunda-feira
 
-* 8:00 - 9:30 - disponível para grupos TRÊS alunos, editar com URI do repositório.
-* 8:00 - 9:30 - disponível para grupos TRÊS alunos, editar com URI do repositório.
-* 8:00 - 9:30 - disponível para grupos TRÊS alunos, editar com URI do repositório.
-* 8:00 - 9:30 - disponível para grupos TRÊS alunos, editar com URI do repositório.
-
-
-## 2025-12-23 - terça-feira
-
-* 8:00 - 9:30 - disponível, editar com URI do repositório.
-* 9:30 - 11:00 - disponível, editar com URI do repositório.
-* 11:00 - 12:30 - disponível, editar com URI do repositório.
-* 14:00 - 15:30 - disponível, editar com URI do repositório.
-* 15:30 - 17:00 - disponível, editar com URI do repositório.
-* 17:00 - 18:30 - disponível, editar com URI do repositório.
-
+* 8:00 - 9:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+* 9:30 - 11:00 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+* 11:00 - 12:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+* 14:00 - 15:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+* 15:30 - 17:00 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+* 17:00 - 18:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+* 19:00 - 20:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+* 20:30 - 22:00 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
