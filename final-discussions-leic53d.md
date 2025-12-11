@@ -13,8 +13,10 @@
 * 8:00 - 9:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
 * 9:30 - 11:00 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
 * 11:00 - 12:30 - grupo 5 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-05
-* 14:00 - 15:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+* 14:00 - 15:30 - grupo 9 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-09
 * 15:30 - 17:00 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
-* 17:00 - 18:30 - grupo 9 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-09
+* 17:00 - 18:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
 * 19:00 - 20:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
 * 20:30 - 22:00 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+
+
