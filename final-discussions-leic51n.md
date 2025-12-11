@@ -2,7 +2,7 @@
 
 ## 2025-12-18 - quinta-feira
 
-* 20:00 - 21:30 - disponível, editar com URI do repositório.
+* 20:00 - 21:30 - Grupo 02 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-02 | Students: 48420, 51191, 52123
 * 21:30 - 23:00 - disponível, editar com URI do repositório.
 
 ## 2025-12-20 - sábado
