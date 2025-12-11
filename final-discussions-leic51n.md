@@ -12,7 +12,7 @@
 * 12:30 - 14:00 - disponível, editar com URI do repositório.
 * 14:30 - 16:00 - disponível, editar com URI do repositório.
 * 16:30 - 17:30 - Grupo 07 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-07 | Students: 51700, 47279
-* 17:30 - 19:00 - disponível, editar com URI do repositório.
+* 17:30 - 19:00 - Grupo 05 | https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-05 | Students: 48070, 49226, 50929
 
 ## 2026-01-05 - segunda-feira
 
