@@ -1,4 +1,4 @@
-# Calendário de discussões - turma LEIC53D
+# Calendário de discussões - turma LEIC51N
 
 ## 2025-12-18 - quinta-feira
 
