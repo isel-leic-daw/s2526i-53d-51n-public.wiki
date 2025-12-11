@@ -1,0 +1,21 @@
+# Calendário de discussões - turma LEIC53D
+
+## 2025-12-18 - quinta-feira
+
+* 20:00 - 21:30 - disponível, editar com URI do repositório.
+* 21:30 - 23:00 - disponível, editar com URI do repositório.
+
+## 2025-12-20 - sábado
+
+* 9:30 - 11:00 - disponível, editar com URI do repositório.
+* 11:00 - 12:30 - disponível, editar com URI do repositório.
+* 12:30 - 14:00 - disponível, editar com URI do repositório.
+* 14:30 - 16:00 - disponível, editar com URI do repositório.
+* 16:30 - 17:30 - disponível, editar com URI do repositório.
+* 17:30 - 19:00 - disponível, editar com URI do repositório.
+
+## 2026-01-05 - segunda-feira
+
+* 18:30 - 20:00 - disponível, editar com URI do repositório.
+* 20:00 - 21:30 - disponível, editar com URI do repositório.
+* 21:30 - 23:00 - disponível, editar com URI do repositório.
