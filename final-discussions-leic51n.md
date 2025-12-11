@@ -12,10 +12,11 @@
 * 12:30 - 14:00 - Grupo 12 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-12 | Students: 49467
 * 14:30 - 16:00 - disponível, editar com URI do repositório.
 * 16:30 - 17:30 - Grupo 07 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-07 | Students: 51700, 47279
-* 17:30 - 19:00 - Grupo 05 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-05 | Students: 48070, 49226, 50929
+* 17:30 - 19:00 - disponível, editar com URI do repositório.
 
 ## 2026-01-05 - segunda-feira
 
+* 17:00 - 18:30 - Grupo 05 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-05 | Students: 48070, 49226, 50929
 * 18:30 - 20:00 - Grupo 04 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-04 | Students: 44811, 50482
 * 20:00 - 21:30 - Grupo 01 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-01 | Students: 48053
 * 21:30 - 23:00 - Grupo 03 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-03 | Students: 49413, 23602
