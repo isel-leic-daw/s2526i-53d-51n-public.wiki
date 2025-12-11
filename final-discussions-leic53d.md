@@ -5,7 +5,7 @@
 * 14:00 - 15:00 - disponível para grupos com UM aluno, editar com URI do repositório.
 * 15:00 - 16:00 - disponível para grupos com UM aluno, editar com URI do repositório.
 * 16:00 - 17:00 - disponível para grupos com UM aluno, editar com URI do repositório.
-* 17:00 - 18:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+* 17:00 - 18:00 - Grupo 14 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-14 | Student: 49452
 * 18:00 - 19:00 - disponível para grupos com UM aluno, editar com URI do repositório.
 
 ## 2025-12-22 - segunda-feira
