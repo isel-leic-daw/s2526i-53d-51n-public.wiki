@@ -2,11 +2,11 @@
 
 ## 2025-12-18 - quinta-feira
 
-14:00 - 15:00 - disponível para grupos com UM aluno, editar com URI do repositório.
-15:00 - 16:00 - disponível para grupos com UM aluno, editar com URI do repositório.
-16:00 - 17:00 - disponível para grupos com UM aluno, editar com URI do repositório.
-17:00 - 18:00 - disponível para grupos com UM aluno, editar com URI do repositório.
-18:00 - 19:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+* 14:00 - 15:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+* 15:00 - 16:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+* 16:00 - 17:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+* 17:00 - 18:00 - disponível para grupos com UM aluno, editar com URI do repositório.
+* 18:00 - 19:00 - disponível para grupos com UM aluno, editar com URI do repositório.
 
 ## 2025-12-22 - segunda-feira
 
