@@ -20,4 +20,8 @@ Student: 51496
 * 19:00 - 20:30 - grupo 7 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-07
 * 20:30 - 22:00 - grupo 13| https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-13
 
+## 2026-01-06 - terça-feira
+
+* 11:00 - 12:30 - Grupo 02 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-02.git | Students; 51689, 51820, 51391
+
 
