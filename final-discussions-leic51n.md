@@ -7,7 +7,7 @@
 
 ## 2025-12-20 - sábado
 
-* 9:30 - 11:00 - Grupo 02 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-02.git | Students; 51689, 51820, 51391
+* 9:30 - 11:00 - disponível.
 * 11:00 - 12:30 - Grupo 09 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-09 | Students: 47076, 46021
 * 12:30 - 14:00 - Grupo 12 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-12 | Students: 49467
 * 14:30 - 16:00 - Grupo 10 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-10 | Students: 47400, 43386
