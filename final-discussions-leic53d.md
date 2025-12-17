@@ -6,12 +6,12 @@
 Student: 51496
 * 15:00 - 16:00 - Grupo 17 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-17 | Student: 44888
 * 16:00 - 17:00 - Grupo 22 |https://github.com/isel-leic-daw/2025-daw-leic53d-leic-53d-22              | Student: 49420
-* 17:00 - 18:00 - Grupo 14 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-14 | Student: 49452
+* 17:00 - 18:00 - disponível para grupos com UM aluno, editar com URI do repositório.
 * 18:00 - 19:00 - Grupo 03 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-03 | Student: 51642
 
 ## 2025-12-22 - segunda-feira
 
-* 8:00 - 9:30 - disponível para grupos com TRÊS alunos, editar com URI do repositório.
+* 8:30 - 9:30 - Grupo 14 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-14 | Student: 49452
 * 9:30 - 11:00 - grupo 21 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-21
 * 11:00 - 12:30 - grupo 5 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-05
 * 14:00 - 15:30 - grupo 9 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-09
