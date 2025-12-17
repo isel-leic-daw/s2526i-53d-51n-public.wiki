@@ -11,7 +11,7 @@ Student: 51496
 
 ## 2025-12-22 - segunda-feira
 
-* 8:30 - 9:30 - Grupo 14 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-14 | Student: 49452
+* 8:30 - 9:30 - Grupo 14 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-14 | Student: 49452
 * 9:30 - 11:00 - grupo 21 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-21
 * 11:00 - 12:30 - grupo 5 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-05
 * 14:00 - 15:30 - grupo 9 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-09
