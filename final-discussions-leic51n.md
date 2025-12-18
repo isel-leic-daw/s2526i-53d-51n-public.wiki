@@ -16,7 +16,7 @@
 
 ## 2025-12-22 - segunda-feira
 
-* 21:30 - 23:00 - Grupo 06 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-06 | Students: 42146
+* 22:00 - 23:30 - Grupo 06 | Repository: https://github.com/isel-leic-daw/2025-daw-leic51n-2025-leic51n-06 | Students: 42146
 
 ## 2026-01-05 - segunda-feira
 
