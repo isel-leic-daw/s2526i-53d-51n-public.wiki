@@ -18,13 +18,13 @@ Student: 51496
 * 15:30 - 17:00 - grupo 8 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-08
 * 17:00 - 18:30 - grupo 1 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-01
 * 19:00 - 20:30 - grupo 7 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-07
-* 20:30 - 22:00 - grupo 13| https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-13
+* 20:30 - 22:00 - disponível, colocar URI do repositório e números dos alunos.
 
 ## 2026-01-06 - terça-feira
 
 * 9:30 - 11:00 - disponível, colocar URI do repositório e números dos alunos.
 * 11:00 - 12:30 - Grupo 02 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-02.git | Students; 51689, 51820, 51391
-* 14:00 - 15:30 - disponível, colocar URI do repositório e números dos alunos.
+* 14:00 - 15:30 - Grupo 13, https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-13 | 50632, 50498, 51733
 * 14:00 - 15:30 - disponível, colocar URI do repositório e números dos alunos.
 * 14:30 - 17:00 - disponível, colocar URI do repositório e números dos alunos.
 
