@@ -22,6 +22,11 @@ Student: 51496
 
 ## 2026-01-06 - terça-feira
 
+* 9:30 - 11:00 - disponível, colocar URI do repositório e números dos alunos.
 * 11:00 - 12:30 - Grupo 02 | Repository: https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-02.git | Students; 51689, 51820, 51391
+* 14:00 - 15:30 - disponível, colocar URI do repositório e números dos alunos.
+* 14:00 - 15:30 - disponível, colocar URI do repositório e números dos alunos.
+* 14:30 - 17:00 - disponível, colocar URI do repositório e números dos alunos.
+
 
 
