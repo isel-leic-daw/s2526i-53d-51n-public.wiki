@@ -28,6 +28,7 @@ Student: 51496
 * 14:30 - 15:30 - Grupo 14 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-14 | Student: 49452 (*)
 * 15:30 - 16:30 - Grupo 1 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-01 | Student: 48951 (*)
 * 16:30 - 17:30 - grupo 7 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic53d-07 (*)
+* 17:30 - 18:30 - grupo 22 | https://github.com/isel-leic-daw/2025-daw-leic53d-leic-53d-22 (*)
 
 (*) - nova discussão.
 
